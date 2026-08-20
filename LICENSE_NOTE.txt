@@ -1,0 +1,1 @@
+Dataset note: market_monthly.csv is derived from Matplotlib bundled sample_data/Stocks.csv. Its header identifies finance.yahoo.com as the data source. Used here for educational portfolio demonstration.

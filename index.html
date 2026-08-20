@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kyle Lim — Year 2 AI & Data Engineering student at Nanyang Polytechnic. Portfolio featuring sensor data engineering, stock forecasting and recommendation systems.">
+  <meta name="theme-color" content="#0b0c0f">
+  <title>Kyle Lim — AI & Data Engineering</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="profile-config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Kyle Lim home">
+      <span class="brand-mark">KL</span>
+      <span class="brand-name">Kyle Lim</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-menu-toggle>
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" data-nav aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> Year 2 · Nanyang Polytechnic</div>
+        <h1 id="hero-title">Building data systems from <span class="text-accent">signal</span> to insight.</h1>
+        <p class="hero-lede">I'm <strong>Kyle Lim</strong>, an AI &amp; Data Engineering student focused on end-to-end systems — sensor collection, data processing, databases, cloud infrastructure and dashboards.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="button button-ghost profile-link" data-profile-link="linkedin" href="#" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-proof" aria-label="Key areas">
+          <span>Python</span><span>C++</span><span>Data Engineering</span><span>IoT &amp; Sensors</span><span>Cloud</span><span>Visualisation</span>
+        </div>
+      </div>
+
+      <aside class="portrait-card reveal reveal-delay" aria-label="Profile photo placeholder">
+        <div class="portrait-placeholder">
+          <div class="portrait-crosshair" aria-hidden="true"></div>
+          <p><strong>Your photo goes here</strong><br><span>Add a clear upper-body or full-body photo with your face visible.</span></p>
+        </div>
+        <div class="portrait-meta">
+          <span>Kyle Lim</span>
+          <span>Singapore · 2026</span>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="section-shell split-section">
+      <div class="section-kicker reveal">01 / ABOUT</div>
+      <div class="section-content reveal">
+        <h2>I turn raw data into systems people can actually use.</h2>
+        <p class="large-copy">I am currently in Year 2 of the Diploma in AI &amp; Data Engineering at Nanyang Polytechnic. My work spans the full data journey: collecting data from physical devices, cleaning and processing it, storing it reliably, and presenting useful information through applications and dashboards.</p>
+        <p>My Year 2 work brings together sensor data analysis, data preparation and visualisation, data security and management, intelligent control systems, applied machine learning, and cloud computing. I use these foundations to build projects that are practical, explainable and designed around real requirements.</p>
+        <div class="about-cards">
+          <div class="mini-card"><span class="mini-label">Current focus</span><strong>Data pipelines &amp; intelligent systems</strong></div>
+          <div class="mini-card"><span class="mini-label">Education</span><strong>Diploma in AI &amp; Data Engineering, NYP</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-shell skills-section">
+      <div class="section-kicker reveal">02 / TOOLKIT</div>
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <span class="skill-index">A</span>
+          <h3>Programming</h3>
+          <p>Python and C++ for data processing, application logic, sensor programming and technical problem solving.</p>
+        </article>
+        <article class="skill-card reveal reveal-delay-1">
+          <span class="skill-index">B</span>
+          <h3>Data Engineering</h3>
+          <p>SQL, validation, feature engineering, data pipelines, structured storage, querying and offline processing.</p>
+        </article>
+        <article class="skill-card reveal reveal-delay-2">
+          <span class="skill-index">C</span>
+          <h3>IoT &amp; Sensors</h3>
+          <p>Arduino Nesso N1, IMU data, accelerometer &amp; gyroscope signals, BLE communication and real-time sampling.</p>
+        </article>
+        <article class="skill-card reveal reveal-delay-3">
+          <span class="skill-index">D</span>
+          <h3>Databases</h3>
+          <p>MariaDB, SQLite, MySQL, Amazon RDS, schema design, reliable storage and data retrieval.</p>
+        </article>
+        <article class="skill-card reveal reveal-delay-3">
+          <span class="skill-index">E</span>
+          <h3>Cloud &amp; Applications</h3>
+          <p>AWS EC2, S3, RDS, CloudWatch, VPC, Flask, Gunicorn, Nginx and Streamlit dashboards.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section-shell projects-section">
+      <div class="section-heading reveal">
+        <div class="section-kicker">03 / SELECTED PROJECTS</div>
+        <h2>Three projects. Different layers of the same data story.</h2>
+        <p>Each case study is structured around the project scope, my role and solution, my work process, and the outcome achieved.</p>
+      </div>
+
+      <article class="project-card project-card-featured reveal">
+        <a class="project-media" href="nesso.html" aria-label="Open Nesso N1 project case study">
+          <img src="nesso-device.png" alt="Arduino Nesso N1 device used for the worker safety monitoring project">
+          <div class="project-media-overlay"></div>
+          <span class="project-number">01</span>
+        </a>
+        <div class="project-info">
+          <div class="project-tags"><span>Data Engineering</span><span>IoT</span><span>BLE</span><span>Python</span></div>
+          <h3><a href="nesso.html">Construction Worker Safety Monitoring</a></h3>
+          <p>A sensor-to-dashboard pipeline using the Arduino Nesso N1 to collect six-axis motion data and identify fall, slip-trip-fall and near-miss movement patterns.</p>
+          <div class="project-role"><span>My focus</span><strong>Data processing, feature engineering &amp; detection logic</strong></div>
+          <a class="text-link" href="nesso.html">View case study <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <div class="project-grid-two">
+        <article class="project-card project-card-compact reveal">
+          <a class="project-media cloud-media" href="stocks.html" aria-label="Open MarketLens stock forecasting case study">
+            <img src="marketlens-dashboard.png" alt="MarketLens dashboard showing Apple stock history and model forecasts">
+            <div class="project-media-overlay"></div>
+            <span class="project-number">02</span>
+          </a>
+          <div class="project-info">
+            <div class="project-tags"><span>Machine Learning</span><span>Time Series</span><span>Python</span><span>Regression</span></div>
+            <h3><a href="stocks.html">MarketLens — Stock Forecasting</a></h3>
+            <p>A personal ML project forecasting Apple monthly price levels from lagged market data, with chronological testing, baseline comparison and an explicit model reality check.</p>
+            <a class="text-link" href="stocks.html">View case study <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card project-card-compact reveal reveal-delay-1">
+          <a class="project-media cloud-media" href="gamematch.html" aria-label="Open GameMatch recommender case study">
+            <img src="gamematch-dashboard.png" alt="GameMatch recommendation dashboard showing games similar to Minecraft">
+            <div class="project-media-overlay"></div>
+            <span class="project-number">03</span>
+          </a>
+          <div class="project-info">
+            <div class="project-tags"><span>Recommender System</span><span>TF-IDF</span><span>Cosine Similarity</span><span>Python</span></div>
+            <h3><a href="gamematch.html">GameMatch — Game Recommender</a></h3>
+            <p>A content-based recommender that turns game genres, moods, pace, modes and gameplay tags into ranked similarity matches.</p>
+            <a class="text-link" href="gamematch.html">View case study <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell statement-section reveal">
+      <p class="statement-label">PERSONAL BRAND</p>
+      <blockquote>“I build reliable data pipelines that connect real-world signals to clear, usable information.”</blockquote>
+    </section>
+
+    <section id="contact" class="section-shell contact-section">
+      <div class="contact-copy reveal">
+        <div class="section-kicker">04 / CONTACT</div>
+        <h2>Let’s connect.</h2>
+        <p>For project discussions, internships or professional networking, my public profiles are linked below.</p>
+      </div>
+      <div class="contact-links reveal reveal-delay">
+        <a class="contact-link profile-link" data-profile-link="linkedin" href="#" target="_blank" rel="noreferrer"><span>LinkedIn</span><span aria-hidden="true">↗</span></a>
+        <a class="contact-link profile-link" data-profile-link="github" href="#" target="_blank" rel="noreferrer"><span>GitHub</span><span aria-hidden="true">↗</span></a>
+        <a class="contact-link profile-link" data-profile-link="email" href="#"><span>Email</span><span aria-hidden="true">↗</span></a>
+        <a class="contact-link profile-link" data-profile-link="whatsapp" href="#" target="_blank" rel="noreferrer"><span>WhatsApp</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <p>© 2026 Kyle Lim. Built as a digital portfolio for AI &amp; Data Engineering.</p>
+    <a href="#main">Back to top ↑</a>
+  </footer>
+</body>
+</html>
